@@ -16,12 +16,12 @@
 </header>
 
 <nav>
-    <a href="officer-dashboard.html">Dashboard</a> |
-    <a href="manage-found-items.html">Manage Found Items</a> |
-    <a href="collection-appointments.html">Appointments</a> |
-    <a href="item-handover.html">Item Handover</a> |
-    <a href="handover-history.html">History</a> |
-    <a href="officer-profile.html">My Profile</a> |
+    <a href="officer-dashboard.php">Dashboard</a> |
+    <a href="manage-found-items.php">Manage Found Items</a> |
+    <a href="collection-appointments.php">Appointments</a> |
+    <a href="item-handover.php">Item Handover</a> |
+    <a href="handover-history.php">History</a> |
+    <a href="officer-profile.php">My Profile</a> |
     <a href="#">Logout</a>
 </nav>
 
@@ -120,7 +120,7 @@
 
     <section>
         <h3>Quick Access</h3>
-        <a href="handover-history.html">View Handover History</a>
+        <a href="handover-history.php">View Handover History</a>
     </section>
 
 </main>

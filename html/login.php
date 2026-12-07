@@ -10,19 +10,19 @@
 <body>
 
   <header class="header topnav">
-    <a href="index.html" class="logo">Campus<span>Lost&amp;Found</span></a>
+    <a href="../index.php" class="logo">Campus<span>Lost&amp;Found</span></a>
     <div class="user-info">
-      <a href="register.html" class="btn btn-small">Register</a>
+      <a href="register." class="btn btn-small">Register</a>
     </div>
   </header>
 
   <nav class="topnav">
-    <a href="index.html">Home</a>
-    <a href="index.html#search">Search Items</a>
-    <a href="index.html#who">Who It's For</a>
-    <a href="index.html#how">How It Works</a>
-    <a href="index.html#hours">Office Hours</a>
-    <a href="index.html#contact">Contact Us</a>
+    <a href="../index.php">Home</a>
+    <a href="../index.php#search">Search Items</a>
+    <a href="../index.php#who">Who It's For</a>
+    <a href="../index.php#how">How It Works</a>
+    <a href="../index.php#hours">Office Hours</a>
+    <a href="../index.php#contact">Contact Us</a>
   </nav>
 
   <main class="container">
@@ -35,7 +35,7 @@
 
         <div id="loginMessage" class="message"></div>
 
-       <form id="loginForm" action="index.html" method="get" onsubmit="return validateLogin()">
+       <form id="loginForm" action="index.php" method="get" onsubmit="return validateLogin()">
           <fieldset>
             <legend>Your account</legend>
             <table class="form-table">
@@ -61,7 +61,7 @@
           <input type="submit" class="btn btn-block" value="Login">
         </form>
 
-        <p class="auth-switch">Don't have an account? <a href="register.html">Register here</a></p>
+        <p class="auth-switch">Don't have an account? <a href="register.php">Register here</a></p>
       </div>
 
       <div class="card">

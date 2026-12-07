@@ -196,7 +196,9 @@
                 </table>
               </fieldset>
               <input type="submit" class="btn btn-success" value="Post Found Item">
-              <button type="button" class="btn btn-secondary" onclick="resetFoundForm()">Cancel</button>
+	      <br>
+	      <br>
+              <input type="reset" class="btn btn-secondary" onclick="resetFoundForm()"/>
             </form>
           </div>
         </div>
@@ -284,7 +286,9 @@
                 </table>
               </fieldset>
               <input type="submit" class="btn" value="Send Claim Request">
-              <button type="button" class="btn btn-secondary" onclick="resetClaimForm()">Cancel</button>
+	      <br>
+	      <br>
+              <input type="reset" class="btn btn-secondary" onclick="resetClaimForm()"/>
             </form>
           </div>
         </div>

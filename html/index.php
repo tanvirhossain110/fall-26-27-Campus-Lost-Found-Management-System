@@ -11,15 +11,15 @@
 <body>
 
   <header class="header">
-    <a href="index.html" class="logo">Campus<span>Lost&amp;Found</span></a>
+    <a href="index.php" class="logo">Campus<span>Lost&amp;Found</span></a>
     <div class="user-info">
-      <a href="login.html" class="btn btn-small btn-light">Login</a>
-      <a href="register.html" class="btn btn-small">Register</a>
+      <a href="html/login.php" class="btn btn-small btn-light">Login</a>
+      <a href="html/register.php" class="btn btn-small">Register</a>
     </div>
   </header>
 
   <nav class="topnav">
-    <a href="index.html" class="active">Home</a>
+    <a href="index.php" class="active">Home</a>
     <a href="#search">Search Items</a>
     <a href="#who">Who It's For</a>
     <a href="#how">How It Works</a>
@@ -89,8 +89,8 @@
             <tbody id="catalogBody"></tbody>
           </table>
         </div>
-        <p class="hint">Think this is yours? <a href="register.html">Create a free account</a> or
-          <a href="login.html">log in</a> to send a claim.</p>
+        <p class="hint">Think this is yours? <a href="html/register.php">Create a free account</a> or
+          <a href="html/login.php">log in</a> to send a claim.</p>
       </div>
     </section>
 
@@ -111,7 +111,7 @@
             <li>Send a claim with proof of ownership</li>
             <li>Track the status of every claim</li>
           </ul>
-          <a href="register.html" class="btn btn-success">Register as Student</a>
+          <a href="html/register.php" class="btn btn-success">Register as Student</a>
         </div>
 
         <div class="role-card visitor">
@@ -123,7 +123,7 @@
             <li>Claim items belonging to your department</li>
             <li>See the status of your claims</li>
           </ul>
-          <a href="register.html" class="btn btn-success">Register as Faculty</a>
+          <a href="html/register.php" class="btn btn-success">Register as Faculty</a>
         </div>
 
         <div class="role-card librarian">
@@ -135,7 +135,7 @@
             <li>Record every handover</li>
             <li>Match lost reports with found items</li>
           </ul>
-          <a href="register.html" class="btn btn-success">Apply as Officer</a>
+          <a href="html/register.php" class="btn btn-success">Apply as Officer</a>
         </div>
 
         <div class="role-card admin">
@@ -147,7 +147,7 @@
             <li>Verify ownership decisions</li>
             <li>Watch analytics and reports</li>
           </ul>
-          <a href="login.html" class="btn">Admin Login</a>
+          <a href="html/login.php" class="btn">Admin Login</a>
         </div>
       </div>
     </section>
@@ -162,13 +162,13 @@
         <div class="step">
           <span class="step-number">1</span>
           <h3>Register</h3>
-          <p>Open <a href="register.html">Register</a>, choose Student, Faculty or Officer,
+          <p>Open <a href="html/register.php">Register</a>, choose Student, Faculty or Officer,
              and fill in the details that type needs.</p>
         </div>
         <div class="step">
           <span class="step-number">2</span>
           <h3>Log in</h3>
-          <p>Use the <a href="login.html">single login page</a>. Campus Lost &amp; Found opens your
+          <p>Use the <a href="html/login.php">single login page</a>. Campus Lost &amp; Found opens your
              own dashboard automatically. Officers log in after an admin approves them.</p>
         </div>
         <div class="step">
@@ -232,8 +232,8 @@
       <div class="cta-band">
         <h2>Lost something on campus?</h2>
         <p>It takes less than two minutes to create an account and report it.</p>
-        <a href="register.html" class="btn btn-light">Create an account</a>
-        <a href="login.html" class="btn btn-secondary">I already have one</a>
+        <a href="html/register.php" class="btn btn-light">Create an account</a>
+        <a href="html/login.php" class="btn btn-secondary">I already have one</a>
       </div>
     </section>
 
