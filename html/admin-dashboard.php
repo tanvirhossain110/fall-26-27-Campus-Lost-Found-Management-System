@@ -6,7 +6,7 @@
     <meta name="description" content="Admin Dashboard">
     <meta name="author" content="Campus Lost & Found Management System">
     <title>Admin Dashboard</title>
-    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="../css/admin.css">
     
 </head>
 <body>
@@ -112,6 +112,6 @@
 <footer>
     <p>Campus Lost & Found Management System</p>
 </footer>
-<script src="js/admin.js" defer></script>
+<script src="../js/admin.js" defer></script>
 </body>
 </html>

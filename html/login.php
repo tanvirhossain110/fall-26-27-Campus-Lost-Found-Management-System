@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Login to the Campus Lost and Found Management System">
   <title>Login | Campus Lost &amp; Found</title>
-  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="../css/auth.css">
 </head>
 <body>
 
@@ -103,8 +103,8 @@
   <footer class="footer">
     &copy; 2026 Campus Lost &amp; Found Management System &middot; CSC 3215 Web Technologies
   </footer>
-     <script src="js/data.js"></script>
-     <script src="js/common.js"></script>
-     <script src="js/login.js"></script>
+     <script src="../js/data.js"></script>
+     <script src="../js/common.js"></script>
+     <script src="../js/login.js"></script>
 </body>
 </html>
