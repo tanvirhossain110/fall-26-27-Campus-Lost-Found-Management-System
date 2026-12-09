@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Handover History">
     <title>Handover History</title>
-    <link rel="stylesheet" href="css/officer.css">
+    <link rel="stylesheet" href="../css/officer.css">
 </head>
 <body>
 
@@ -71,7 +71,7 @@
     <p>Campus Lost & Found Management System</p>
 </footer>
 
-<script src="js/officer.js"></script>
+<script src="../js/officer.js"></script>
 
 </body>
 </html>

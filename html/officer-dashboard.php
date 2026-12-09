@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Lost and Found Officer Dashboard">
     <title>Officer Dashboard</title>
-    <link rel="stylesheet" href="css/officer.css">
+    <link rel="stylesheet" href="../css/officer.css">
 </head>
 <body>
 
@@ -16,13 +16,13 @@
 </header>
 
 <nav>
-    <a href="officer-dashboard.html">Dashboard</a> |
-    <a href="manage-found-items.html">Manage Found Items</a> |
-    <a href="collection-appointments.html">Appointments</a> |
-    <a href="item-handover.html">Item Handover</a> |
-    <a href="handover-history.html">History</a> |
-    <a href="officer-profile.html">My Profile</a> |
-    <a href="login.html">Logout</a>
+    <a href="officer-dashboard.php">Dashboard</a> |
+    <a href="manage-found-items.php">Manage Found Items</a> |
+    <a href="collection-appointments.php">Appointments</a> |
+    <a href="item-handover.php">Item Handover</a> |
+    <a href="handover-history.php">History</a> |
+    <a href="officer-profile.php">My Profile</a> |
+    <a href="login.php">Logout</a>
 </nav>
 
 <main>
@@ -31,11 +31,11 @@
         <h2>Dashboard</h2>
         <p>Welcome to Lost & Found Management System.</p>
 
-        <a href="manage-found-items.html">
+        <a href="manage-found-items.php">
             <button>Add Found Item</button>
         </a>
 
-        <a href="collection-appointments.html">
+        <a href="collection-appointments.php">
             <button>Appointments</button>
         </a>
     </section>
@@ -86,10 +86,10 @@
         <h2>Quick Access</h2>
 
         <ul>
-            <li><a href="manage-found-items.html">Manage Found Items</a></li>
-            <li><a href="collection-appointments.html">Collection Appointments</a></li>
-            <li><a href="item-handover.html">Complete Item Handover</a></li>
-            <li><a href="handover-history.html">View Handover History</a></li>
+            <li><a href="manage-found-items.php">Manage Found Items</a></li>
+            <li><a href="collection-appointments.php">Collection Appointments</a></li>
+            <li><a href="item-handover.php">Complete Item Handover</a></li>
+            <li><a href="handover-history.php">View Handover History</a></li>
         </ul>
     </section>
 
@@ -99,7 +99,7 @@
     <p>Campus Lost & Found Management System</p>
 </footer>
 
-<script src="js/officer.js"></script>
+<script src="../js/officer.js"></script>
 
 </body>
 </html>

@@ -5,24 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Create a Campus Lost and Found account">
   <title>Register | Campus Lost &amp; Found</title>
-  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="../css/auth.css">
 </head>
 <body>
 
   <header class="header">
-    <a href="index.html" class="logo">Campus<span>Lost&amp;Found</span></a>
+    <a href="../index.php" class="logo">Campus<span>Lost&amp;Found</span></a>
     <div class="user-info">
-      <a href="login.html" class="btn btn-small btn-light">Login</a>
+      <a href="login.php" class="btn btn-small btn-light">Login</a>
     </div>
   </header>
 
   <nav class="topnav">
-    <a href="index.html">Home</a>
-    <a href="index.html#search">Search Items</a>
-    <a href="index.html#who">Who It's For</a>
-    <a href="index.html#how">How It Works</a>
-    <a href="index.html#hours">Office Hours</a>
-    <a href="index.html#contact">Contact Us</a>
+    <a href="../index.php">Home</a>
+    <a href="../index.php#search">Search Items</a>
+    <a href="../index.php#who">Who It's For</a>
+    <a href="../index.php#how">How It Works</a>
+    <a href="../index.php#hours">Office Hours</a>
+    <a href="../index.php#contact">Contact Us</a>
   </nav>
 
   <main class="container">
@@ -34,7 +34,7 @@
 
         <div id="registerMessage" class="message"></div>
 
-        <form id="registerForm" action="login.html" method="get" onsubmit="return validateRegister()">
+        <form id="registerForm" action="login.php" method="get" onsubmit="return validateRegister()">
 
           <!-- TYPE OF USER -->
           <fieldset>
@@ -300,7 +300,7 @@
           </div>
         </form>
 
-        <p class="auth-switch">Already have an account? <a href="login.html">Login here</a></p>
+        <p class="auth-switch">Already have an account? <a href="login.php">Login here</a></p>
       </div>
     </div>
   </main>
@@ -309,8 +309,8 @@
     &copy; 2026 Campus Lost &amp; Found Management System &middot; CSC 3215 Web Technologies
   </footer>
 
-     <script src="js/data.js"></script>
-     <script src="js/common.js"></script>
-     <script src="js/register.js"></script>
+     <script src="../js/data.js"></script>
+     <script src="../js/common.js"></script>
+     <script src="../js/register.js"></script>
 </body>
 </html>

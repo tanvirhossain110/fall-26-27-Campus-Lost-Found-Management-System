@@ -54,14 +54,14 @@ function validateLogin() {
   let form = document.getElementById("loginForm");
   switch (foundUser.role) {
     case "Admin":
-      form.action = "admin-dashboard.html";
+      form.action = "admin-dashboard.php";
       break;
     case "Officer":
-      form.action = "officer-dashboard.html";
+      form.action = "officer-dashboard.php";
       break;
     case "Student":
     case "Faculty":
-      form.action = "student-faculty.html";
+      form.action = "student-faculty.php";
       break;
   }
 

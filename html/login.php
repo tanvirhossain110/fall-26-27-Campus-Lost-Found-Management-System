@@ -35,7 +35,7 @@
 
         <div id="loginMessage" class="message"></div>
 
-       <form id="loginForm" action="index.php" method="get" onsubmit="return validateLogin()">
+       <form id="loginForm" action="../index.php" method="get" onsubmit="return validateLogin()">
           <fieldset>
             <legend>Your account</legend>
             <table class="form-table">

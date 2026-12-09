@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Student and Faculty dashboard of the Campus Lost and Found Management System">
   <title>Student / Faculty Dashboard | Campus Lost &amp; Found</title>
-  <link rel="stylesheet" href="css/student-faculty.css">
+  <link rel="stylesheet" href="../css/student-faculty.css">
 </head>
 <body>
 
   <header class="header">
-    <a href="index.html" class="logo">Campus<span>Lost&amp;Found</span></a>
+    <a href="../index.php" class="logo">Campus<span>Lost&amp;Found</span></a>
     <div class="user-info">
       <span class="badge student">Student</span>
       <span>Welcome, Muhtasim Sami </span>
-      <a href="index.html" class="btn btn-small btn-light">Logout</a>
+      <a href="../index.php" class="btn btn-small btn-light">Logout</a>
     </div>
   </header>
 
@@ -343,9 +343,9 @@
     &copy; 2026 Campus Lost &amp; Found Management System &middot; CSC 3215 Web Technologies
   </footer>
 
-  <script src="js/data.js"></script>
-  <script src="js/common.js"></script>
-  <script src="js/student-faculty.js"></script>
+  <script src="../js/data.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/student-faculty.js"></script>
 </body>
 </html>
 

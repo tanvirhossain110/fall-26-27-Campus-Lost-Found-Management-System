@@ -6,7 +6,7 @@
     <meta name="description" content="User Management">
     <meta name="author" content="Campus Lost & Found Management System">
     <title>User Management</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
     
 </head>
 <body>
@@ -17,13 +17,13 @@
 </header>
 
 <nav>
-    <a href="admin-dashboard.html">Dashboard</a>
-    <a href="user-management.html">User Management</a>
-    <a href="role-management.html">Role Management</a>
-    <a href="category-management.html">Category Management</a>
-    <a href="campus-locations.html">Campus Locations</a>
-    <a href="reports-analytics.html">Reports & Analytics</a>
-    <a href="admin-profile.html">Admin Profile</a>
+    <a href="admin-dashboard.php">Dashboard</a>
+    <a href="user-management.php">User Management</a>
+    <a href="role-management.php">Role Management</a>
+    <a href="category-management.php">Category Management</a>
+    <a href="campus-locations.php">Campus Locations</a>
+    <a href="reports-analytics.php">Reports & Analytics</a>
+    <a href="admin-profile.php">Admin Profile</a>
 </nav>
 
 <main>
@@ -130,6 +130,6 @@
 <footer>
     <p>Campus Lost & Found Management System</p>
 </footer>
-<script src="js/admin.js" defer></script>
+<script src="../js/admin.js" defer></script>
 </body>
 </html>

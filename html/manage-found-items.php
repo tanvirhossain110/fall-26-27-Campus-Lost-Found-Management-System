@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Manage Found Items">
     <title>Manage Found Items</title>
-    <link rel="stylesheet" href="css/officer.css">
+    <link rel="stylesheet" href="../css/officer.css">
 </head>
 <body>
 
@@ -16,12 +16,12 @@
 </header>
 
 <nav>
-    <a href="officer-dashboard.html">Dashboard</a> |
-    <a href="manage-found-items.html">Manage Found Items</a> |
-    <a href="collection-appointments.html">Appointments</a> |
-    <a href="item-handover.html">Item Handover</a> |
-    <a href="handover-history.html">History</a> |
-    <a href="officer-profile.html">My Profile</a> |
+    <a href="officer-dashboard.php">Dashboard</a> |
+    <a href="manage-found-items.php">Manage Found Items</a> |
+    <a href="collection-appointments.php">Appointments</a> |
+    <a href="item-handover.php">Item Handover</a> |
+    <a href="handover-history.php">History</a> |
+    <a href="officer-profile.php">My Profile</a> |
     <a href="#">Logout</a>
 </nav>
 
@@ -133,7 +133,7 @@
     <p>Campus Lost & Found Management System</p>
 </footer>
 
-<script src="js/officer.js"></script>
+<script src="../js/officer.js"></script>
 
 </body>
 </html>

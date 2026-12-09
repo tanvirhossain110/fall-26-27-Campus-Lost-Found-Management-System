@@ -6,7 +6,7 @@
     <meta name="description" content="Campus Location Management">
     <meta name="author" content="Campus Lost & Found Management System">
     <title>Campus Location Management</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
     
 </head>
 <body>
@@ -102,6 +102,6 @@
 <footer>
     <p>Campus Lost & Found Management System</p>
 </footer>
-<script src="js/admin.js" defer></script>
+<script src="../js/admin.js" defer></script>
 </body>
 </html>

@@ -109,7 +109,7 @@ function validateRegister() {
   if (newUser.status === "Pending") {
     text += "An admin will check your details; you can log in after approval.";
   } else {
-    text += "<a href='login.html'>Log in now</a>.";
+    text += "<a href='login.php'>Log in now</a>.";
   }
   text += "<br><span class='hint'>Frontend version: the account is kept until this page reloads. " +
           "The PHP backend will save it permanently.</span>";
