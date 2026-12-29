@@ -410,7 +410,7 @@ function renderClaimItems() {
   let shown = 0;
 
   for (const item of foundItems) {
-    let matchesKeyword = containsText(item.itemName, keyword) || containsText(item.category, keyword) ||
+    let matchesKeyword = (item.itemName, keyword) || containsText(item.category, keyword) ||
                          containsText(item.location, keyword);
     let matchesCategory = (category === "All" || item.category === category);
 
