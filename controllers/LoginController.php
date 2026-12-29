@@ -62,11 +62,11 @@ class LoginController
         // Store session + redirect target
         $_SESSION["user"] = $foundUser;
         switch ($foundUser["role"]) {
-            case "Admin":   $action = "../view/admin-dashboard.php"; break;
-            case "Officer": $action = "../view/officer-dashboard.php"; break;
+            case "Admin":   $action = "../views/admin-dashboard.php"; break;
+            case "Officer": $action = "../views/officer-dashboard.php"; break;
             case "Student":
-            case "Faculty": $action = "../view/student-faculty.php"; break;
-            default:        $action = "../view/login.php";
+            case "Faculty": $action = "../views/student-faculty.php"; break;
+            default:        $action = "../views/login.php";
         }
         $_SESSION["redirect"] = $action;
         return true;

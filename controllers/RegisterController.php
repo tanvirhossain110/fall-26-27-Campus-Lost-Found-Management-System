@@ -198,7 +198,7 @@ class RegisterController
         if ($newUser["status"] === "Pending") {
             $text .= "An admin will check your details; you can log in after approval.";
         } else {
-            $text .= "<a href='../view/login.php'>Log in now</a>.";
+            $text .= "<a href='../views/login.php'>Log in now</a>.";
         }
         $_SESSION["registerMessage"] = ["text"=>$text,"type"=>"success"];
         return true;
