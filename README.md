@@ -27,4 +27,13 @@
 - Item Category & Campus Location Management
 - System Analytics & Reports
 
+---
+
+## Database Setup
+
+- phpMyAdmin: Import → choose schema.sql → Go.
+- CLI: 
+    ```bash
+    mysql -u root -p < database/schema.sql
+    ```
 
