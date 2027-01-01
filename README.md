@@ -5,6 +5,13 @@
 - Found Item Post
 - Search & Claim Request
 
+<!--
+    Unique Features for Student / Faculty
+        - clame "button"
+        - picture upload option
+        - "notify others" button
+-->
+
 ## 2. Lost & Found Officer
 - Physical Item Inventory
 - Collection Appointment Scheduling
@@ -19,4 +26,14 @@
 - User & Role Management
 - Item Category & Campus Location Management
 - System Analytics & Reports
+
+---
+
+## Database Setup
+
+- phpMyAdmin: Import → choose schema.sql → Go.
+- CLI: 
+    ```bash
+    mysql -u root -p < database/schema.sql
+    ```
 
